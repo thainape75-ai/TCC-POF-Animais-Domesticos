@@ -1,0 +1,226 @@
+
+====================================
+modelo 
+====================================
+
+Teste de Breusch-Pagan:
+
+	studentized Breusch-Pagan test
+
+data:  m
+BP = 0.84973, df = 1, p-value = 0.3566
+
+
+Coeficientes com erros-padrao robustos HC1:
+
+t test of coefficients:
+
+             Estimate Std. Error t value  Pr(>|t|)    
+(Intercept) -2.923909   0.608447 -4.8055 1.807e-06 ***
+log_renda    0.665165   0.071744  9.2714 < 2.2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+====================================
+modelo1 
+====================================
+
+Teste de Breusch-Pagan:
+
+	studentized Breusch-Pagan test
+
+data:  m
+BP = 0.3524, df = 1, p-value = 0.5528
+
+
+Coeficientes com erros-padrao robustos HC1:
+
+t test of coefficients:
+
+             Estimate Std. Error t value  Pr(>|t|)    
+(Intercept) -2.830987   0.567836 -4.9856 7.882e-07 ***
+log_renda    0.586499   0.067328  8.7111 < 2.2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+====================================
+modelo10 
+====================================
+
+Teste de Breusch-Pagan:
+
+	studentized Breusch-Pagan test
+
+data:  m
+BP = 0.040429, df = 1, p-value = 0.8406
+
+
+Coeficientes com erros-padrao robustos HC1:
+
+t test of coefficients:
+
+            Estimate Std. Error t value  Pr(>|t|)    
+(Intercept)  6.09895    1.25134  4.8739 5.845e-06 ***
+log_renda   -0.19000    0.14697 -1.2928       0.2    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+====================================
+modelo11 
+====================================
+
+Teste de Breusch-Pagan:
+
+	studentized Breusch-Pagan test
+
+data:  m
+BP = 4.1252, df = 1, p-value = 0.04225
+
+
+Coeficientes com erros-padrao robustos HC1:
+
+t test of coefficients:
+
+            Estimate Std. Error t value Pr(>|t|)   
+(Intercept) 4.036980   1.373485  2.9392 0.004717 **
+log_renda   0.033963   0.166731  0.2037 0.839302   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+====================================
+modelo12 
+====================================
+
+Teste de Breusch-Pagan:
+
+	studentized Breusch-Pagan test
+
+data:  m
+BP = 0.57762, df = 1, p-value = 0.4472
+
+
+Coeficientes com erros-padrao robustos HC1:
+
+t test of coefficients:
+
+             Estimate Std. Error t value Pr(>|t|)  
+(Intercept)  4.237915   2.117716  2.0012  0.06068 .
+log_renda   -0.060181   0.251448 -0.2393  0.81355  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+====================================
+modelo13 
+====================================
+
+Teste de Breusch-Pagan:
+
+	studentized Breusch-Pagan test
+
+data:  m
+BP = 0.012734, df = 1, p-value = 0.9102
+
+
+Coeficientes com erros-padrao robustos HC1:
+
+t test of coefficients:
+
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept)  0.18420    4.06887  0.0453   0.9654
+log_renda    0.41370    0.47932  0.8631   0.4212
+
+
+====================================
+modelo4 
+====================================
+
+Teste de Breusch-Pagan:
+
+	studentized Breusch-Pagan test
+
+data:  m
+BP = 12.838, df = 1, p-value = 0.0003396
+
+
+Coeficientes com erros-padrao robustos HC1:
+
+t test of coefficients:
+
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -2.78235    0.98681 -2.8195 0.005298 ** 
+log_renda    0.66976    0.11403  5.8733 1.78e-08 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+====================================
+modelo5 
+====================================
+
+Teste de Breusch-Pagan:
+
+	studentized Breusch-Pagan test
+
+data:  m
+BP = 1.4621, df = 1, p-value = 0.2266
+
+
+Coeficientes com erros-padrao robustos HC1:
+
+t test of coefficients:
+
+            Estimate Std. Error t value Pr(>|t|)  
+(Intercept) -3.30021    3.34215 -0.9875  0.36155  
+log_renda    0.69131    0.34154  2.0241  0.08939 .
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+====================================
+modelo7 
+====================================
+
+Teste de Breusch-Pagan:
+
+	studentized Breusch-Pagan test
+
+data:  m
+BP = 2.7119, df = 1, p-value = 0.0996
+
+
+Coeficientes com erros-padrao robustos HC1:
+
+t test of coefficients:
+
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept)  1.09894    1.86942  0.5879   0.5675
+log_renda    0.13976    0.20974  0.6664   0.5178
+
+
+====================================
+modelo8 
+====================================
+
+Teste de Breusch-Pagan:
+
+	studentized Breusch-Pagan test
+
+data:  m
+BP = 14.042, df = 1, p-value = 0.0001788
+
+
+Coeficientes com erros-padrao robustos HC1:
+
+t test of coefficients:
+
+            Estimate Std. Error t value  Pr(>|t|)    
+(Intercept) -4.75173    1.14718 -4.1421 5.498e-05 ***
+log_renda    0.71495    0.13718  5.2117 5.563e-07 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+

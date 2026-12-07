@@ -1,0 +1,201 @@
+
+====================================
+modelo1 
+====================================
+
+Call:
+lm(formula = log_gastos ~ log_renda, data = log_1300201_renda)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-3.4295 -0.9720 -0.0291  0.8825  4.5557 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -2.83099    0.56096  -5.047  5.8e-07 ***
+log_renda    0.58650    0.06632   8.844  < 2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 1.373 on 668 degrees of freedom
+Multiple R-squared:  0.1048,	Adjusted R-squared:  0.1035 
+F-statistic: 78.21 on 1 and 668 DF,  p-value: < 2.2e-16
+
+
+====================================
+modelo10 
+====================================
+
+Call:
+lm(formula = log_gastos ~ log_renda, data = log_8700102_renda)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-2.3829 -0.5976  0.0568  0.6962  2.2301 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)   6.0990     1.2437   4.904  5.2e-06 ***
+log_renda    -0.1900     0.1457  -1.304    0.196    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 1.07 on 76 degrees of freedom
+Multiple R-squared:  0.0219,	Adjusted R-squared:  0.00903 
+F-statistic: 1.702 on 1 and 76 DF,  p-value: 0.196
+
+
+====================================
+modelo11 
+====================================
+
+Call:
+lm(formula = log_gastos ~ log_renda, data = log_8700104_renda)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-2.2540 -0.9304 -0.1929  0.9649  2.1774 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)   
+(Intercept)  4.03698    1.38205   2.921  0.00496 **
+log_renda    0.03396    0.16287   0.209  0.83555   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 1.099 on 58 degrees of freedom
+Multiple R-squared:  0.0007492,	Adjusted R-squared:  -0.01648 
+F-statistic: 0.04348 on 1 and 58 DF,  p-value: 0.8355
+
+
+====================================
+modelo12 
+====================================
+
+Call:
+lm(formula = log_gastos ~ log_renda, data = log_8700202_renda)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-1.38500 -0.65379  0.04702  0.70378  1.11185 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)  
+(Intercept)  4.23791    2.35985   1.796   0.0893 .
+log_renda   -0.06018    0.27649  -0.218   0.8301  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.8237 on 18 degrees of freedom
+Multiple R-squared:  0.002625,	Adjusted R-squared:  -0.05278 
+F-statistic: 0.04738 on 1 and 18 DF,  p-value: 0.8301
+
+
+====================================
+modelo13 
+====================================
+
+Call:
+lm(formula = log_gastos ~ log_renda, data = log_8700204_renda)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-1.06962 -0.59226 -0.06616  0.52255  1.21720 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept)   0.1842     3.7262   0.049    0.962
+log_renda     0.4137     0.4397   0.941    0.383
+
+Residual standard error: 0.9437 on 6 degrees of freedom
+Multiple R-squared:  0.1286,	Adjusted R-squared:  -0.01669 
+F-statistic: 0.8851 on 1 and 6 DF,  p-value: 0.3831
+
+
+====================================
+modelo4 
+====================================
+
+Call:
+lm(formula = log_gastos ~ log_renda, data = log_1300301_renda)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-3.7756 -0.8387  0.2700  0.9301  2.2918 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  -2.7823     0.9341  -2.978  0.00326 ** 
+log_renda     0.6698     0.1051   6.371 1.29e-09 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 1.221 on 198 degrees of freedom
+Multiple R-squared:  0.1701,	Adjusted R-squared:  0.1659 
+F-statistic: 40.59 on 1 and 198 DF,  p-value: 1.289e-09
+
+
+====================================
+modelo5 
+====================================
+
+Call:
+lm(formula = log_gastos ~ log_renda, data = log_1300401_renda)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-1.0097 -0.8517 -0.1340  0.2861  1.8432 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept)  -3.3002     5.3347  -0.619    0.559
+log_renda     0.6913     0.6062   1.140    0.298
+
+Residual standard error: 1.126 on 6 degrees of freedom
+Multiple R-squared:  0.1781,	Adjusted R-squared:  0.04117 
+F-statistic: 1.301 on 1 and 6 DF,  p-value: 0.2976
+
+
+====================================
+modelo7 
+====================================
+
+Call:
+lm(formula = log_gastos ~ log_renda, data = log_1300601_renda)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-1.07063 -0.58171 -0.02854  0.63634  1.23237 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept)   1.0989     2.3886   0.460    0.654
+log_renda     0.1398     0.2839   0.492    0.631
+
+Residual standard error: 0.7884 on 12 degrees of freedom
+Multiple R-squared:  0.0198,	Adjusted R-squared:  -0.06188 
+F-statistic: 0.2424 on 1 and 12 DF,  p-value: 0.6314
+
+
+====================================
+modelo8 
+====================================
+
+Call:
+lm(formula = log_gastos ~ log_renda, data = log_1300701_renda)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-2.4946 -0.7570 -0.0622  0.7551  4.0935 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  -4.7517     0.9541  -4.981 1.59e-06 ***
+log_renda     0.7149     0.1109   6.446 1.23e-09 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 1.121 on 164 degrees of freedom
+Multiple R-squared:  0.2021,	Adjusted R-squared:  0.1973 
+F-statistic: 41.55 on 1 and 164 DF,  p-value: 1.23e-09
+
